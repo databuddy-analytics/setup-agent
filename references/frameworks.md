@@ -138,7 +138,7 @@ Custom HTML tag with an inline loader (creates the script element, sets `data-cl
 
 ### Cal.com
 
-Install the Databuddy app from the Cal.com App Store, activate per event page with the Client ID from the dashboard. Self-hosted Databuddy: also supply the API URL and Script URL during setup. Add `cal.com` and `*.cal.com` to the website's allowed origins (Settings → Security) so Cal.com booking pages can send events under the same Client ID as the main site.
+Install the Databuddy app from the Cal.com App Store, activate per event page with the Client ID from the dashboard. Add `cal.com` and `*.cal.com` to the website's allowed origins (Settings → Security) so Cal.com booking pages can send events under the same Client ID as the main site.
 
 ## How to verify
 
