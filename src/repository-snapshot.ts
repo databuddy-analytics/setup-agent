@@ -16,6 +16,7 @@ const SOURCE_EXTENSIONS = new Set([
   ".css",
   ".scss",
   ".html",
+  ".htm",
   ".vue",
   ".svelte",
   ".astro",
